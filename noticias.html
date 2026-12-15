@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notícias XSports</title>
+  <meta name="description" content="Notícias, novidades e bastidores da XSports. Acompanhe tudo o que acontece dentro do canal.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Notícias XSports">
+  <meta property="og:description" content="Notícias, novidades e bastidores da XSports. Acompanhe tudo o que acontece dentro do canal.">
+  <meta name="theme-color" content="#d52827">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800;900&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 + ícones (se o site já carrega, pode remover estas duas linhas) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link href="assets/css/noticias.css" rel="stylesheet">
+</head>
+<body>
+<header class="xs-header navbar navbar-expand-lg" data-bs-theme="dark">
+  <div class="container-xxl xs-container">
+    <a class="navbar-brand py-0 me-lg-4" href="" aria-label="XSports — página inicial">
+      <img src="assets/img/logo-xsports.png" width="196" height="28" alt="XSports">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#xsNav" aria-controls="xsNav" aria-expanded="false" aria-label="Abrir menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="xsNav">
+      <nav class="mx-lg-auto" aria-label="Principal">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Como Sintonizar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Programação</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Nossos talentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Xstatísticas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contato</a></li>
+        </ul>
+      </nav>
+    <div class="xs-social ">
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+    </div>
+    </div>
+  </div>
+</header>
+
+<!-- BARRA DE PROPOSTA: só para aprovar o layout. Depois de escolher, apague este bloco
+     e deixe no grid só a classe escolhida (news-grid--bento ou news-grid--uniform). -->
+<div class="xs-proposta d-flex align-items-center justify-content-center gap-1">
+  <span class="xs-proposta__label">Proposta</span>
+  <button type="button" class="btn" data-layout-toggle="bento" aria-pressed="true">Bento editorial</button>
+  <button type="button" class="btn" data-layout-toggle="uniform" aria-pressed="false">Grade uniforme</button>
+</div>
+
+<main class="xs-page">
+  <div class="container-xxl xs-container">
+    <h1 class="xs-page-title">Notícias XSports</h1>
+    <p class="xs-page-intro">Notícias, novidades e bastidores da XSports. Acompanhe tudo o que acontece dentro do canal.</p>
+
+    <div class="news-grid news-grid--bento mt-4" data-news-grid>
+        <article class="news-grid__item" data-bento="feature">
+          <a class="news-card" href="noticias/pro-tour-stu-brasilia.html">
+            <div class="news-card__media">
+              <img src="assets/img/pro-tour-stu.webp" width="850" height="478" alt="" loading="eager" fetchpriority="high" decoding="async">
+            </div>
+            <div class="news-card__body">
+              <h2 class="news-card__title">Pro Tour STU chega à tela da XSports com etapa de Brasília</h2>
+              <p class="news-card__excerpt">O skate brasileiro ganha ainda mais espaço na TV aberta com transmissão exclusiva das semifinais e finais.</p>
+              <div class="news-card__cta" aria-hidden="true"><span>Ler →</span></div>
+            </div>
+          </a>
+        </article>
+        <article class="news-grid__item" data-bento="wide-a">
+          <a class="news-card" href="noticias/nbb-caixa-temporada-2026-27.html">
+            <div class="news-card__media">
+              <img src="assets/img/nbb-caixa.webp" width="850" height="562" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="news-card__body">
+              <h2 class="news-card__title">NBB CAIXA segue jogando na tela da XSports</h2>
+              <p class="news-card__excerpt">A parceria foi renovada para a temporada 2026/27: 48 jogos, playoffs e finais ao vivo no canal 100% esportivo.</p>
+              <div class="news-card__cta" aria-hidden="true"><span>Ler →</span></div>
+            </div>
+          </a>
+        </article>
+        <article class="news-grid__item" data-bento="tall-b">
+          <a class="news-card" href="noticias/campeonato-frances-ligue-1.html">
+            <div class="news-card__media">
+              <img src="assets/img/campeonato-frances.webp" width="850" height="531" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="news-card__body">
+              <h2 class="news-card__title">Campeonato Francês chega à XSports para todo o Brasil</h2>
+              <p class="news-card__excerpt">Talento, intensidade, juventude e uma conexão histórica com o Brasil, agora ao vivo e de graça na TV aberta.</p>
+              <div class="news-card__cta" aria-hidden="true"><span>Ler →</span></div>
+            </div>
+          </a>
+        </article>
+        <article class="news-grid__item" data-bento="small-a">
+          <a class="news-card" href="noticias/youtube-1-milhao-inscritos.html">
+            <div class="news-card__media">
+              <img src="assets/img/youtube-1-milhao.webp" width="850" height="560" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="news-card__body">
+              <h2 class="news-card__title">XSports alcança 1 milhão de inscritos no YouTube</h2>
+              <p class="news-card__excerpt">Um marco digital para uma televisão que nasceu aberta, conectando esporte ao vivo, sinal livre e comunidade.</p>
+              <div class="news-card__cta" aria-hidden="true"><span>Ler →</span></div>
+            </div>
+          </a>
+        </article>
+        <article class="news-grid__item" data-bento="tall-a">
+          <a class="news-card" href="noticias/um-ano-de-xsports.html">
+            <div class="news-card__media">
+              <img src="assets/img/um-ano-xsports.webp" width="850" height="482" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="news-card__body">
+              <h2 class="news-card__title">Um ano de XSports. E uma torcida inteira pela frente.</h2>
+              <p class="news-card__excerpt">Um ano de esporte ao vivo, informação, entretenimento e uma proposta clara: ser um canal aberto a todos e gratuito.</p>
+              <div class="news-card__cta" aria-hidden="true"><span>Ler →</span></div>
+            </div>
+          </a>
+        </article>
+        <article class="news-grid__item" data-bento="small-b">
+          <a class="news-card" href="noticias/liga-saudita.html">
+            <div class="news-card__media">
+              <img src="assets/img/liga-saudita.webp" width="850" height="531" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="news-card__body">
+              <h2 class="news-card__title">Liga Saudita chega à XSports com grandes estrelas do futebol mundial</h2>
+              <p class="news-card__excerpt">Cristiano Ronaldo, Karim Benzema, Malcom e Roger Ibañez entram em campo ao vivo e de graça na TV aberta.</p>
+              <div class="news-card__cta" aria-hidden="true"><span>Ler →</span></div>
+            </div>
+          </a>
+        </article>
+        <article class="news-grid__item" data-bento="wide-b">
+          <a class="news-card" href="noticias/serie-b-2026.html">
+            <div class="news-card__media">
+              <img src="assets/img/serie-b.webp" width="850" height="560" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="news-card__body">
+              <h2 class="news-card__title">É tempo de Série B na XSports</h2>
+              <p class="news-card__excerpt">O Campeonato Brasileiro Série B 2026 chega à televisão aberta com dois jogos por rodada e sinal para todo o país.</p>
+              <div class="news-card__cta" aria-hidden="true"><span>Ler →</span></div>
+            </div>
+          </a>
+        </article>
+    </div>
+
+    <div class="text-center mt-4" data-more-wrap>
+      <!-- TODO: apontar para a página 2 / paginação -->
+      <a href="#" class="btn btn-xs-outline">Veja mais notícias</a>
+    </div>
+  </div>
+</main>
+
+<footer class="xs-footer">
+  <div class="container-xxl xs-container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-4">
+    <div>
+      <img src="assets/img/logo-xsports.png" width="196" height="28" alt="XSports">
+      <div class="xs-footer__links">
+        <a href="#">Contato</a>
+        <a href="#">Trabalhe Conosco</a>
+      </div>
+    </div>
+    <div class="d-flex flex-column align-items-md-end">
+    <div class="xs-social ">
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="XSports no LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+    </div>
+      <p class="xs-footer__legal text-md-end">© 2026 XSports. Todos os direitos reservados.<span>Canal 100% esportivo da TV brasileira.</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/noticias.js" defer></script>
+</body>
+</html>
